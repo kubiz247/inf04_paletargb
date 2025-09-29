@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="inf04_paletargb.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Label
+                Text=""
+                x:Name="ColorBox"
+                HeightRequest="200"
+                WidthRequest="200"
+                BackgroundColor="Black"/>
+            <HorizontalStackLayout HorizontalOptions="Center">
+                <Label Text="RED"/>
+                <Slider x:Name="RedSlider" Minimum="0" Maximum="255" ValueChanged="OnSliderChanged" WidthRequest="1000" HeightRequest="50"/>
+                <Label Text="255"/>
+            </HorizontalStackLayout>
+            <HorizontalStackLayout HorizontalOptions="Center">
+                <Label Text="GREEN"/>
+                <Slider x:Name="GreenSlider" Minimum="0" Maximum="255" ValueChanged="OnSliderChanged1" WidthRequest="1000" HeightRequest="50"/>
+                <Label Text="255"/>
+            </HorizontalStackLayout>
+            <HorizontalStackLayout HorizontalOptions="Center">
+                <Label Text="BLUE"/>
+                <Slider x:Name="BlueSlider" Minimum="0" Maximum="255" ValueChanged="OnSliderChanged2" WidthRequest="1000" HeightRequest="50"/>
+                <Label Text="255"/>
+            </HorizontalStackLayout>
+            <Label>Wartosc: </Label>
+
+            <Label>Kolor</Label>
+            <Button Text="Pobierz" Clicked="Pobierz_Clicked" BackgroundColor="#CD853F" x:Name="Pobierz"/>
+            <Entry BackgroundColor="White" Text="255, 255, 255" x:Name="Zwrocona"/>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
